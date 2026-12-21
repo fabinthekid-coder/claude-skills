@@ -1,0 +1,4 @@
+{
+  "name": "modo-orquestrador",
+  "description": "Configura e roda o \"Modo Deus\" do Claude Code: um modelo forte (Opus) planeja e vários executores baratos (Haiku) trabalham em paralelo, cada um no ciclo executa → verifica → corrige."
+}
