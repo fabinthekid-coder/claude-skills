@@ -2,16 +2,15 @@
 
 ## Criar uma skill
 
-1. Copie `modelo/` para `skills/nome-da-skill/` e renomeie `SKILL.modelo.md` para `SKILL.md`.
+1. Copie `modelo/SKILL.modelo.md` para `plugins/nome-da-skill/skills/nome-da-skill/SKILL.md`.
 2. Escolha um nome que seja uma imagem do método, com letras minúsculas, sem acento e com hífens.
 3. Escreva a descrição com: o que produz, quando usar (com palavras reais) e quando não usar.
 4. Preencha o corpo. Cada regra vem com o motivo.
 5. Acrescente pelo menos dois casos em `evals/`: um típico e um difícil.
-6. Inclua a skill na tabela do `README.md`.
+6. Crie `README.md` e `.claude-plugin/plugin.json` na pasta do plugin, seguindo os existentes.
+7. Inclua a skill em `.claude-plugin/marketplace.json` e na tabela do `README.md`.
 
 ## Antes de enviar
-
-Na pasta `plugins/gabinete`:
 
 ```bash
 pip install pyyaml

@@ -1,0 +1,12 @@
+{
+  "name": "golem",
+  "description": "Cria, testa e conserta prompts, skills e equipes de agentes.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Fábio Ferreira Filho",
+    "url": "https://github.com/fabinthekid-coder"
+  },
+  "homepage": "https://github.com/fabinthekid-coder/claude-skills/tree/main/plugins/golem",
+  "repository": "https://github.com/fabinthekid-coder/claude-skills",
+  "license": "MIT"
+}

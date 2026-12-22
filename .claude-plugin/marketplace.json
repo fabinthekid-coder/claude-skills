@@ -1,24 +1,69 @@
 {
   "name": "skills-em-portugues",
-  "description": "Skills em português para o Claude: escrita, pesquisa, estudo, divulgação, carrosséis e orquestração de subagentes.",
+  "description": "Doze skills em português para o Claude: escrita, pesquisa, estudo, divulgação e automação com IA.",
   "owner": {
-    "name": "fabinthekid-coder"
+    "name": "Fábio Ferreira Filho"
   },
   "plugins": [
     {
+      "name": "scriptorium",
+      "source": "./plugins/scriptorium",
+      "description": "Escreve textos longos com tese, plano por parágrafo e fontes com nível de verificação."
+    },
+    {
+      "name": "ourives",
+      "source": "./plugins/ourives",
+      "description": "Revisa com intervenção mínima e preserva a voz de quem escreveu."
+    },
+    {
+      "name": "palimpsesto",
+      "source": "./plugins/palimpsesto",
+      "description": "Funde vários documentos em um só, sem perder conteúdo nem esconder divergências."
+    },
+    {
+      "name": "pedra-de-roseta",
+      "source": "./plugins/pedra-de-roseta",
+      "description": "Traduz ou deixa mais claro um documento inteiro, com fidelidade integral."
+    },
+    {
+      "name": "astrolabio",
+      "source": "./plugins/astrolabio",
+      "description": "Planeja e executa buscas sistemáticas, com protocolo e registro que outra pessoa pode repetir."
+    },
+    {
+      "name": "lupa-e-lampiao",
+      "source": "./plugins/lupa-e-lampiao",
+      "description": "Lê um texto de perto, uma unidade por vez, com intérpretes que divergem."
+    },
+    {
+      "name": "advocatus-diaboli",
+      "source": "./plugins/advocatus-diaboli",
+      "description": "Encontra pontos cegos e faz as perguntas difíceis antes da banca ou do cliente."
+    },
+    {
+      "name": "sabatina",
+      "source": "./plugins/sabatina",
+      "description": "Treina para prova, banca e entrevista, com simulação e correção por critérios."
+    },
+    {
+      "name": "vitral",
+      "source": "./plugins/vitral",
+      "description": "Transforma conteúdo denso em carrossel, roteiro de vídeo, fio ou newsletter, com fidelidade à fonte."
+    },
+    {
       "name": "carrossel-viral-de-nicho",
       "source": "./plugins/carrossel-viral-de-nicho",
-      "description": "Transforma artigos, livros e posts em carrosséis em português para Instagram, TikTok e LinkedIn."
+      "description": "Produz o carrossel completo, do roteiro às artes, com estética sacra analógica."
+    },
+    {
+      "name": "golem",
+      "source": "./plugins/golem",
+      "description": "Cria, testa e conserta prompts, skills e equipes de agentes."
     },
     {
       "name": "modo-orquestrador",
       "source": "./plugins/modo-orquestrador",
-      "description": "Opus planeja e vários executores Haiku trabalham em paralelo, com verificação."
-    },
-    {
-      "name": "gabinete",
-      "source": "./plugins/gabinete",
-      "description": "Dez skills em português para escrever, revisar, pesquisar, estudar, traduzir, treinar e divulgar com IA."
+      "description": "Um modelo forte planeja e vários executores mais baratos trabalham em paralelo."
     }
   ]
 }

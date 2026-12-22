@@ -3,6 +3,7 @@
 
 Uso: python ferramentas/validar.py
 """
+import json
 import re
 import sys
 from pathlib import Path
@@ -10,6 +11,8 @@ from pathlib import Path
 import yaml
 
 RAIZ = Path(__file__).resolve().parent.parent
+# Anteriores ao padrão da coleção: ainda sem casos em evals/ e sem "Pronto quando".
+ANTERIORES = {"carrossel-viral-de-nicho", "modo-orquestrador"}
 
 
 def validar(pasta: Path, readme: str) -> list[str]:
@@ -38,16 +41,16 @@ def validar(pasta: Path, readme: str) -> list[str]:
         erros.append("description contém < ou >")
     if len(texto.splitlines()) > 500:
         erros.append("SKILL.md passa de 500 linhas")
-    if "## Pronto quando" not in texto:
+    if pasta.name not in ANTERIORES and "## Pronto quando" not in texto:
         erros.append("falta a seção 'Pronto quando'")
     # Todo arquivo de apoio citado existe, e todo arquivo existente é citado.
-    citados = set(re.findall(r"\b((?:references|scripts|assets)/[\w.\-]+\.\w+)", texto))
+    citados = set(re.findall(r"\b((?:references|scripts|assets)/[\w.\-/]+\.\w+)", texto))
     existentes = {str(p.relative_to(pasta).as_posix()) for d in ("references", "scripts", "assets")
-                  for p in (pasta / d).glob("*") if p.is_file()}
+                  for p in (pasta / d).rglob("*") if p.is_file() and "__pycache__" not in p.parts}
     erros += [f"citado e inexistente: {c}" for c in sorted(citados - existentes)]
     erros += [f"existe e não é citado: {c}" for c in sorted(existentes - citados)]
     casos = [c for c in (pasta / "evals").glob("*") if c.is_dir()]
-    if len(casos) < 2:
+    if pasta.name not in ANTERIORES and len(casos) < 2:
         erros.append("menos de dois casos em evals/")
     for c in casos:
         for obrig in ("prompt.md", "case.yaml"):
@@ -55,17 +58,40 @@ def validar(pasta: Path, readme: str) -> list[str]:
                 erros.append(f"evals/{c.name}: falta {obrig}")
         if not list((c / "graders").glob("*.md")):
             erros.append(f"evals/{c.name}: sem critérios em graders/")
-    if f"skills/{pasta.name}/SKILL.md" not in readme:
+    if f"(plugins/{pasta.name})" not in readme:
         erros.append("não aparece no README")
+    return erros
+
+
+def validar_plugin(raiz: Path, catalogo: dict) -> list[str]:
+    erros = []
+    for obrig in ("README.md", ".claude-plugin/plugin.json"):
+        if not (raiz / obrig).exists():
+            return [f"falta {obrig}"]
+    man = json.loads((raiz / ".claude-plugin/plugin.json").read_text(encoding="utf-8"))
+    if man.get("name") != raiz.name:
+        erros.append("name do plugin.json difere da pasta")
+    if man.get("license") and not (raiz / "LICENSE").exists():
+        erros.append("plugin.json declara licença, mas falta LICENSE")
+    item = catalogo.get(raiz.name)
+    if not item:
+        erros.append("não aparece no marketplace.json")
+    elif item["source"] != f"./plugins/{raiz.name}" or item["description"] != man.get("description"):
+        erros.append("marketplace.json e plugin.json divergem")
     return erros
 
 
 def main() -> int:
     readme = (RAIZ / "README.md").read_text(encoding="utf-8")
-    pastas = sorted(p for p in (RAIZ / "skills").iterdir() if p.is_dir())
+    mercado = json.loads((RAIZ / ".claude-plugin/marketplace.json").read_text(encoding="utf-8"))
+    catalogo = {p["name"]: p for p in mercado["plugins"]}
+    pastas = sorted(p for p in (RAIZ / "plugins").iterdir() if p.is_dir())
     falhas = 0
+    for nome in sorted(set(catalogo) - {p.name for p in pastas}):
+        falhas += 1
+        print(f"FALHA  {nome}: está no marketplace.json, mas não existe a pasta")
     for p in pastas:
-        erros = validar(p, readme)
+        erros = validar_plugin(p, catalogo) + validar(p / "skills" / p.name, readme)
         falhas += len(erros)
         print(("ok     " if not erros else "FALHA  ") + p.name)
         for e in erros:

@@ -1,0 +1,12 @@
+{
+  "name": "ourives",
+  "description": "Revisa com intervenção mínima e preserva a voz de quem escreveu.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Fábio Ferreira Filho",
+    "url": "https://github.com/fabinthekid-coder"
+  },
+  "homepage": "https://github.com/fabinthekid-coder/claude-skills/tree/main/plugins/ourives",
+  "repository": "https://github.com/fabinthekid-coder/claude-skills",
+  "license": "MIT"
+}

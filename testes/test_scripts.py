@@ -1,11 +1,18 @@
 """Testes dos scripts das skills. Rode: python -m unittest discover testes"""
+import json
 import subprocess
 import sys
 import tempfile
 import unittest
 from pathlib import Path
 
-SKILLS = Path(__file__).resolve().parent.parent / "skills"
+PLUGINS = Path(__file__).resolve().parent.parent / "plugins"
+
+
+def caminho(rel):
+    """'ourives/scripts/x.py' vira plugins/ourives/skills/ourives/scripts/x.py."""
+    nome = rel.split("/")[0]
+    return PLUGINS / nome / "skills" / rel
 
 
 class Base(unittest.TestCase):
@@ -20,7 +27,7 @@ class Base(unittest.TestCase):
         return str(p)
 
     def rodar(self, script, *args):
-        r = subprocess.run([sys.executable, "-X", "utf8", str(SKILLS / script), *args],
+        r = subprocess.run([sys.executable, "-X", "utf8", str(caminho(script)), *args],
                            capture_output=True, text=True, encoding="utf-8")
         self.assertEqual(r.stderr, "")
         return r.returncode, r.stdout
@@ -116,7 +123,7 @@ class Fidelidade(Base):
 
 class Triagem(Base):
     S = "astrolabio/scripts/triagem.py"
-    CAB = (SKILLS / "astrolabio/assets/registro.csv").read_text(encoding="utf-8")
+    CAB = caminho("astrolabio/assets/registro.csv").read_text(encoding="utf-8")
 
     def test_fluxo(self):
         t = self.arq("r.csv", self.CAB +
@@ -136,6 +143,22 @@ class Triagem(Base):
         cod, out = self.rodar(self.S, t)
         self.assertEqual(cod, 1)
         self.assertIn("sem motivo", out)
+
+
+class Instalador(Base):
+    S = "modo-orquestrador/scripts/instalar.py"
+
+    def test_configura_sem_sobrescrever(self):
+        self.arq("CLAUDE.md", "# Regras da casa\n")
+        for _ in range(2):  # a segunda vez não pode duplicar nada
+            cod, out = self.rodar(self.S, str(self.dir), "--compactacao", "60")
+            self.assertEqual(cod, 0, out)
+        texto = (self.dir / "CLAUDE.md").read_text(encoding="utf-8")
+        self.assertTrue(texto.startswith("# Regras da casa"))
+        self.assertEqual(texto.count("modo-orquestrador:inicio"), 1)
+        cfg = json.loads((self.dir / ".claude/settings.json").read_text(encoding="utf-8"))
+        self.assertEqual(cfg, {"env": {"CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "60"}})
+        self.assertTrue((self.dir / ".claude/agents/executor.md").exists())
 
 
 if __name__ == "__main__":

@@ -4,4 +4,4 @@ dist/
 .DS_Store
 .env
 *-workspace/
-skills/*/evals/results/
+plugins/*/skills/*/evals/results/

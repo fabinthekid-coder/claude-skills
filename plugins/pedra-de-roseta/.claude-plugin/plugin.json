@@ -1,0 +1,12 @@
+{
+  "name": "pedra-de-roseta",
+  "description": "Traduz ou deixa mais claro um documento inteiro, com fidelidade integral.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Fábio Ferreira Filho",
+    "url": "https://github.com/fabinthekid-coder"
+  },
+  "homepage": "https://github.com/fabinthekid-coder/claude-skills/tree/main/plugins/pedra-de-roseta",
+  "repository": "https://github.com/fabinthekid-coder/claude-skills",
+  "license": "MIT"
+}

@@ -1,59 +1,137 @@
-# Skills em português para o Claude
+![Claude Skills: doze métodos de trabalho em português](assets/banner.png)
 
-| Skill | O que faz |
-|---|---|
-| [`carrossel-viral-de-nicho`](plugins/carrossel-viral-de-nicho/skills/carrossel-viral-de-nicho/SKILL.md) | Transforma artigo acadêmico, livro, documento ou post em carrossel em português para Instagram, TikTok e LinkedIn, com roteiro encadeado, arte clássica em domínio público e estética de filme analógico. |
-| [`modo-orquestrador`](plugins/modo-orquestrador/skills/modo-orquestrador/SKILL.md) | Configura e roda o "Modo Deus" do Claude Code: um modelo forte planeja e vários executores baratos trabalham em paralelo, cada um no ciclo executa → verifica → corrige. |
+# Claude Skills em português
 
-## Gabinete de Curiosidades
+Doze skills que ensinam o Claude a escrever, pesquisar, divulgar e automatizar com método: etapas claras, critério de pronto e conferência no fim.
 
-Dez skills para escrever, pesquisar, estudar e divulgar, instaladas de uma vez no plugin `gabinete`. Veja o [guia completo](plugins/gabinete/README.md).
+[![Validação](https://github.com/fabinthekid-coder/claude-skills/actions/workflows/validar.yml/badge.svg)](https://github.com/fabinthekid-coder/claude-skills/actions/workflows/validar.yml)
 
-| Skill | O que faz |
-|---|---|
-| [`scriptorium`](plugins/gabinete/skills/scriptorium/SKILL.md) | Escreve textos longos com tese, plano e fontes verificadas. |
-| [`ourives`](plugins/gabinete/skills/ourives/SKILL.md) | Revisa com intervenção mínima e preserva a voz do autor. |
-| [`palimpsesto`](plugins/gabinete/skills/palimpsesto/SKILL.md) | Funde vários documentos em um sem perder conteúdo. |
-| [`pedra-de-roseta`](plugins/gabinete/skills/pedra-de-roseta/SKILL.md) | Traduz ou clarifica com fidelidade integral. |
-| [`advocatus-diaboli`](plugins/gabinete/skills/advocatus-diaboli/SKILL.md) | Encontra pontos cegos e faz perguntas difíceis. |
-| [`astrolabio`](plugins/gabinete/skills/astrolabio/SKILL.md) | Faz busca sistemática, com protocolo e registro. |
-| [`lupa-e-lampiao`](plugins/gabinete/skills/lupa-e-lampiao/SKILL.md) | Lê um texto de perto, unidade por unidade. |
-| [`sabatina`](plugins/gabinete/skills/sabatina/SKILL.md) | Treina para prova, banca e entrevista. |
-| [`vitral`](plugins/gabinete/skills/vitral/SKILL.md) | Transforma conteúdo denso em divulgação honesta. |
-| [`golem`](plugins/gabinete/skills/golem/SKILL.md) | Cria, testa e conserta prompts, skills e agentes. |
+[Instalar](#instalação) · [Skills](#skills) · [Exemplo](#exemplo) · [Qual usar](#qual-usar) · [Como a qualidade é conferida](#como-a-qualidade-é-conferida) · [English](README.en.md)
 
-## Instalação no Claude Code
+Uma *skill* é um conjunto de instruções, textos de apoio e scripts que o Claude carrega quando o pedido combina com ela. Em vez de repetir o mesmo prompt longo, a pessoa pede normalmente e o método vem junto.
 
-Adicione este repositório:
+## Instalação
+
+No Claude Code, adicione a coleção uma vez:
 
 ```
 /plugin marketplace add fabinthekid-coder/claude-skills
 ```
 
-Depois instale a skill que quiser:
+Depois instale só o que for usar, trocando o nome:
 
 ```
-/plugin install carrossel-viral-de-nicho@skills-em-portugues
+/plugin install ourives@skills-em-portugues
 ```
 
+**No aplicativo do Claude:** baixe o arquivo `.plugin` da skill em [Releases](https://github.com/fabinthekid-coder/claude-skills/releases/latest) e envie na área de plugins. A disponibilidade depende do plano.
+
+## Skills
+
+Cada nome leva a uma página com o problema que a skill resolve, exemplos de pedido e o que ela entrega.
+
+### Escrever e revisar
+
+| Skill | O que faz |
+|---|---|
+| [**scriptorium**](plugins/scriptorium) | Escreve textos longos com tese, plano por parágrafo e fontes com nível de verificação. |
+| [**ourives**](plugins/ourives) | Revisa com intervenção mínima e preserva a voz de quem escreveu. |
+| [**palimpsesto**](plugins/palimpsesto) | Funde vários documentos em um só, sem perder conteúdo nem esconder divergências. |
+| [**pedra-de-roseta**](plugins/pedra-de-roseta) | Traduz ou deixa mais claro um documento inteiro, com fidelidade integral. |
+
+### Pesquisar e estudar
+
+| Skill | O que faz |
+|---|---|
+| [**astrolabio**](plugins/astrolabio) | Planeja e executa buscas sistemáticas, com protocolo e registro que outra pessoa pode repetir. |
+| [**lupa-e-lampiao**](plugins/lupa-e-lampiao) | Lê um texto de perto, uma unidade por vez, com intérpretes que divergem. |
+| [**advocatus-diaboli**](plugins/advocatus-diaboli) | Encontra pontos cegos e faz as perguntas difíceis antes da banca ou do cliente. |
+| [**sabatina**](plugins/sabatina) | Treina para prova, banca e entrevista, com simulação e correção por critérios. |
+
+### Divulgar
+
+| Skill | O que faz |
+|---|---|
+| [**vitral**](plugins/vitral) | Transforma conteúdo denso em carrossel, roteiro de vídeo, fio ou newsletter, com fidelidade à fonte. |
+| [**carrossel-viral-de-nicho**](plugins/carrossel-viral-de-nicho) | Produz o carrossel completo, do roteiro às artes, com estética sacra analógica. |
+
+### Automatizar com IA
+
+| Skill | O que faz |
+|---|---|
+| [**golem**](plugins/golem) | Cria, testa e conserta prompts, skills e equipes de agentes. |
+| [**modo-orquestrador**](plugins/modo-orquestrador) | Um modelo forte planeja e vários executores mais baratos trabalham em paralelo. |
+
+## Exemplo
+
+Modelos de linguagem revisam bem, mas às vezes apagam um dado sem avisar. A skill `ourives` compara as versões com um script. Aqui, a revisão trocou "120 pessoas em Recife" por "várias pessoas":
+
+```console
+$ python comparar_versoes.py original.md revisado.md
+frases do original alteradas: 1 de 2 (50%)
+tamanho: 11 para 9 palavras (-18%)
+
+Números: 1 sumiram, 0 apareceram
+  - sumiu: 120
+
+Nomes e siglas: 1 sumiram, 0 apareceram
+  - sumiu: Recife
 ```
-/plugin install modo-orquestrador@skills-em-portugues
+
+A ideia se repete na coleção: o modelo cuida da linguagem, e um script confere o que precisa ser exato.
+
+## Qual usar
+
+```mermaid
+flowchart LR
+    A[O que você tem?] --> B[Um tema] --> B1[astrolabio: achar fontes]
+    B --> B2[scriptorium: escrever]
+    A --> C[Um texto pronto] --> C1[ourives: revisar]
+    C --> C2[advocatus-diaboli: testar as ideias]
+    C --> C3[lupa-e-lampiao: entender a fundo]
+    C --> C4[pedra-de-roseta: traduzir ou clarear]
+    C --> C5[vitral ou carrossel: divulgar]
+    A --> D[Vários documentos] --> D1[palimpsesto: unir]
+    A --> E[Prova ou entrevista] --> E1[sabatina: treinar]
+    A --> F[Tarefa que se repete] --> F1[golem: criar o prompt]
+    A --> G[Tarefa grande e divisível] --> G1[modo-orquestrador: dividir entre agentes]
 ```
 
+## Como a qualidade é conferida
+
+- **Validação automática** a cada envio: estrutura das skills, manifestos e catálogo.
+- **Testes dos scripts** em Python, rodados no GitHub Actions.
+- **Casos de avaliação** em dez das doze skills: um pedido típico e um difícil, com critérios escritos. Ainda não há resultados publicados.
+- **Scripts sem dependências externas**, para rodar em qualquer máquina com Python 3.10 ou mais recente.
+
+## Princípios
+
+1. **Fonte antes de frase.** O que não foi conferido é marcado como não conferido.
+2. **A autoria é da pessoa.** Tese, posição e escolhas são dela.
+3. **Mostrar a lacuna.** Limites e falhas aparecem na entrega.
+4. **Qualidade, não disfarce.** Nenhuma skill serve para esconder o uso de IA.
+
+## Organização
+
 ```
-/plugin install gabinete@skills-em-portugues
+plugins/NOME/          um plugin independente por skill
+  README.md            o que é e como pedir
+  skills/NOME/
+    SKILL.md           instruções
+    references/        apoio lido sob demanda
+    scripts/           conferências em Python
+    evals/             casos de avaliação
+ferramentas/           validação e empacotamento
+testes/                testes dos scripts
+modelo/                ponto de partida para uma skill nova
 ```
 
-## Como usar
+## Contribuir
 
-Peça normalmente, por exemplo:
+Problemas e sugestões são bem-vindos em [Issues](https://github.com/fabinthekid-coder/claude-skills/issues). Para propor uma skill, veja [CONTRIBUTING.md](CONTRIBUTING.md).
 
-- "Transforme este artigo em um carrossel para o Instagram."
-- "Ative o modo orquestrador neste projeto."
-- "Use o modo orquestrador para criar testes para os 6 serviços em `src/services/`."
+## Autor e licença
 
-O carrossel usa Python e Playwright para tratar imagens e exportar os slides. O instalador do modo orquestrador precisa de Python 3.10 ou mais recente.
+Criado por [Fábio Ferreira Filho](https://github.com/fabinthekid-coder).
 
-## Licença
-
-O plugin `gabinete` usa a licença [MIT](plugins/gabinete/LICENSE), que vale só para ele.
+As skills com arquivo `LICENSE` na pasta usam a licença MIT. `carrossel-viral-de-nicho` e `modo-orquestrador` ainda não têm licença aberta: fale comigo antes de redistribuir.

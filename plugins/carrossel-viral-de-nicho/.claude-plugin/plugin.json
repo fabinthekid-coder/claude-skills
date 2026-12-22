@@ -1,1 +1,11 @@
-{"name": "carrossel-viral-de-nicho", "description": "Transforma artigo acad\u00eamico, post, documento ou livro em carrossel viral de nicho, sempre em portugu\u00eas, para Instagram, TikTok e LinkedIn, com ganchos fortes, arte sacra/cl\u00e1ssica em dom\u00ednio p\u00fablico e design de est\u00e9tica sacra anal\u00f3gica."}
+{
+  "name": "carrossel-viral-de-nicho",
+  "description": "Produz o carrossel completo, do roteiro às artes, com estética sacra analógica.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Fábio Ferreira Filho",
+    "url": "https://github.com/fabinthekid-coder"
+  },
+  "homepage": "https://github.com/fabinthekid-coder/claude-skills/tree/main/plugins/carrossel-viral-de-nicho",
+  "repository": "https://github.com/fabinthekid-coder/claude-skills"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "vitral",
+  "description": "Transforma conteúdo denso em carrossel, roteiro de vídeo, fio ou newsletter, com fidelidade à fonte.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Fábio Ferreira Filho",
+    "url": "https://github.com/fabinthekid-coder"
+  },
+  "homepage": "https://github.com/fabinthekid-coder/claude-skills/tree/main/plugins/vitral",
+  "repository": "https://github.com/fabinthekid-coder/claude-skills",
+  "license": "MIT"
+}

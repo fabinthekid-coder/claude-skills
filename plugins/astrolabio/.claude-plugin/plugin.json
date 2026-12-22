@@ -1,0 +1,12 @@
+{
+  "name": "astrolabio",
+  "description": "Planeja e executa buscas sistemáticas, com protocolo e registro que outra pessoa pode repetir.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Fábio Ferreira Filho",
+    "url": "https://github.com/fabinthekid-coder"
+  },
+  "homepage": "https://github.com/fabinthekid-coder/claude-skills/tree/main/plugins/astrolabio",
+  "repository": "https://github.com/fabinthekid-coder/claude-skills",
+  "license": "MIT"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "advocatus-diaboli",
+  "description": "Encontra pontos cegos e faz as perguntas difíceis antes da banca ou do cliente.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Fábio Ferreira Filho",
+    "url": "https://github.com/fabinthekid-coder"
+  },
+  "homepage": "https://github.com/fabinthekid-coder/claude-skills/tree/main/plugins/advocatus-diaboli",
+  "repository": "https://github.com/fabinthekid-coder/claude-skills",
+  "license": "MIT"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "scriptorium",
+  "description": "Escreve textos longos com tese, plano por parágrafo e fontes com nível de verificação.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Fábio Ferreira Filho",
+    "url": "https://github.com/fabinthekid-coder"
+  },
+  "homepage": "https://github.com/fabinthekid-coder/claude-skills/tree/main/plugins/scriptorium",
+  "repository": "https://github.com/fabinthekid-coder/claude-skills",
+  "license": "MIT"
+}

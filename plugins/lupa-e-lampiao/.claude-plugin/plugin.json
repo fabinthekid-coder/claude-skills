@@ -1,0 +1,12 @@
+{
+  "name": "lupa-e-lampiao",
+  "description": "Lê um texto de perto, uma unidade por vez, com intérpretes que divergem.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Fábio Ferreira Filho",
+    "url": "https://github.com/fabinthekid-coder"
+  },
+  "homepage": "https://github.com/fabinthekid-coder/claude-skills/tree/main/plugins/lupa-e-lampiao",
+  "repository": "https://github.com/fabinthekid-coder/claude-skills",
+  "license": "MIT"
+}

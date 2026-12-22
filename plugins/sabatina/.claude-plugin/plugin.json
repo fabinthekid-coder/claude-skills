@@ -1,0 +1,12 @@
+{
+  "name": "sabatina",
+  "description": "Treina para prova, banca e entrevista, com simulação e correção por critérios.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Fábio Ferreira Filho",
+    "url": "https://github.com/fabinthekid-coder"
+  },
+  "homepage": "https://github.com/fabinthekid-coder/claude-skills/tree/main/plugins/sabatina",
+  "repository": "https://github.com/fabinthekid-coder/claude-skills",
+  "license": "MIT"
+}

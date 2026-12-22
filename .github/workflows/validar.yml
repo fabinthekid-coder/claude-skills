@@ -10,9 +10,6 @@ permissions:
 jobs:
   validar:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: plugins/gabinete
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -21,3 +18,4 @@ jobs:
       - run: pip install pyyaml
       - run: python ferramentas/validar.py
       - run: python -m unittest discover testes
+      - run: python ferramentas/empacotar.py

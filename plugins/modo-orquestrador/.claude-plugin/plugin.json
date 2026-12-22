@@ -1,4 +1,11 @@
 {
   "name": "modo-orquestrador",
-  "description": "Configura e roda o \"Modo Deus\" do Claude Code: um modelo forte (Opus) planeja e vários executores baratos (Haiku) trabalham em paralelo, cada um no ciclo executa → verifica → corrige."
+  "description": "Um modelo forte planeja e vários executores mais baratos trabalham em paralelo.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Fábio Ferreira Filho",
+    "url": "https://github.com/fabinthekid-coder"
+  },
+  "homepage": "https://github.com/fabinthekid-coder/claude-skills/tree/main/plugins/modo-orquestrador",
+  "repository": "https://github.com/fabinthekid-coder/claude-skills"
 }

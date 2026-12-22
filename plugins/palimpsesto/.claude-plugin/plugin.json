@@ -1,0 +1,12 @@
+{
+  "name": "palimpsesto",
+  "description": "Funde vários documentos em um só, sem perder conteúdo nem esconder divergências.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Fábio Ferreira Filho",
+    "url": "https://github.com/fabinthekid-coder"
+  },
+  "homepage": "https://github.com/fabinthekid-coder/claude-skills/tree/main/plugins/palimpsesto",
+  "repository": "https://github.com/fabinthekid-coder/claude-skills",
+  "license": "MIT"
+}
