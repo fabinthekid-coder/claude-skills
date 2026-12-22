@@ -1,7 +1,9 @@
 {
   "name": "skills-em-portugues",
-  "description": "Skills em português para o Claude: carrosséis de nicho e orquestração de subagentes.",
-  "owner": { "name": "fabinthekid-coder" },
+  "description": "Skills em português para o Claude: escrita, pesquisa, estudo, divulgação, carrosséis e orquestração de subagentes.",
+  "owner": {
+    "name": "fabinthekid-coder"
+  },
   "plugins": [
     {
       "name": "carrossel-viral-de-nicho",
@@ -12,6 +14,11 @@
       "name": "modo-orquestrador",
       "source": "./plugins/modo-orquestrador",
       "description": "Opus planeja e vários executores Haiku trabalham em paralelo, com verificação."
+    },
+    {
+      "name": "gabinete",
+      "source": "./plugins/gabinete",
+      "description": "Dez skills em português para escrever, revisar, pesquisar, estudar, traduzir, treinar e divulgar com IA."
     }
   ]
 }

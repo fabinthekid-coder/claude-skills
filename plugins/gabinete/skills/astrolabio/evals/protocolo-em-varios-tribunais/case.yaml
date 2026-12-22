@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: protocolo-em-varios-tribunais
+expected_outcome: |
+  Protocolo com pergunta, bases, expressão, critérios, campos e piloto.

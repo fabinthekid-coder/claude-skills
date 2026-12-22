@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+dist/
+.DS_Store
+.env
+*-workspace/
+skills/*/evals/results/

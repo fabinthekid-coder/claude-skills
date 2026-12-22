@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: inciso-de-lei
+expected_outcome: |
+  Leitura cerrada do inciso, com termos, contexto e divergência interpretativa.

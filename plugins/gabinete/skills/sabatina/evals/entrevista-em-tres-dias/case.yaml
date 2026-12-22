@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: entrevista-em-tres-dias
+expected_outcome: |
+  Inicia o treino com pergunta e espera, sem entregar respostas prontas.

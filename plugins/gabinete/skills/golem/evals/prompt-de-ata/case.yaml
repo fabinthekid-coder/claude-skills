@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: prompt-de-ata
+expected_outcome: |
+  Prompt com formato, limites motivados, tratamento de lacunas e testes.

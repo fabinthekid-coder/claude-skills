@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: fluidez-sem-mudar-ideias
+expected_outcome: |
+  Texto mais fluido, com todos os dados, e lista de mudanças com motivo.
