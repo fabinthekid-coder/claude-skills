@@ -27,4 +27,4 @@ Slides em PNG e PDF, legenda, variações de capa e créditos das imagens.
 
 Para chamar direto: `/carrossel-viral-de-nicho:carrossel-viral-de-nicho`
 
-Instruções completas em [SKILL.md](skills/carrossel-viral-de-nicho/SKILL.md). Parte da coleção [claude-skills](https://github.com/fabinthekid-coder/claude-skills).
+Instruções completas em [SKILL.md](skills/carrossel-viral-de-nicho/SKILL.md). Licença [MIT](LICENSE).

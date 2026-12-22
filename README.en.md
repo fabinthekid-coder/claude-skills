@@ -62,4 +62,4 @@ In Claude Code:
 
 ## Author and licence
 
-Created by [Fábio Ferreira Filho](https://github.com/fabinthekid-coder). Skills with a `LICENSE` file in their folder are MIT licensed. `carrossel-viral-de-nicho` and `modo-orquestrador` have no open licence yet.
+Created by [Fábio Ferreira Filho](https://github.com/fabinthekid-coder). The whole collection is [MIT](LICENSE) licensed.

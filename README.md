@@ -135,4 +135,4 @@ Problemas e sugestões são bem-vindos em [Issues](https://github.com/fabintheki
 
 Criado por [Fábio Ferreira Filho](https://github.com/fabinthekid-coder).
 
-As skills com arquivo `LICENSE` na pasta usam a licença MIT. `carrossel-viral-de-nicho` e `modo-orquestrador` ainda não têm licença aberta: fale comigo antes de redistribuir.
+Toda a coleção usa a licença [MIT](LICENSE): pode usar, adaptar e redistribuir, mantendo o aviso de autoria.

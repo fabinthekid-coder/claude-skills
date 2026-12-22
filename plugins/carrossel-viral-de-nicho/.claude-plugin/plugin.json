@@ -7,5 +7,6 @@
     "url": "https://github.com/fabinthekid-coder"
   },
   "homepage": "https://github.com/fabinthekid-coder/claude-skills/tree/main/plugins/carrossel-viral-de-nicho",
-  "repository": "https://github.com/fabinthekid-coder/claude-skills"
+  "repository": "https://github.com/fabinthekid-coder/claude-skills",
+  "license": "MIT"
 }

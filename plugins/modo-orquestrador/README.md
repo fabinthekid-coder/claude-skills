@@ -31,4 +31,4 @@ Projeto configurado ou tarefa concluída, com relato do que foi verificado.
 
 Para chamar direto: `/modo-orquestrador:modo-orquestrador`
 
-Instruções completas em [SKILL.md](skills/modo-orquestrador/SKILL.md). Parte da coleção [claude-skills](https://github.com/fabinthekid-coder/claude-skills).
+Instruções completas em [SKILL.md](skills/modo-orquestrador/SKILL.md). Licença [MIT](LICENSE).
