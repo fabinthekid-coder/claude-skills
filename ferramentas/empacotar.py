@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Gera um arquivo .plugin por skill em dist/, para instalar uma a uma.
+"""Gera um arquivo .plugin por skill em downloads/, para instalar uma a uma.
 
 Uso: python ferramentas/empacotar.py [nome ...]
 """
@@ -12,7 +12,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 
 def main() -> int:
     nomes = sys.argv[1:] or sorted(p.name for p in (RAIZ / "plugins").iterdir() if p.is_dir())
-    destino = RAIZ / "dist"
+    destino = RAIZ / "downloads"
     destino.mkdir(exist_ok=True)
     for nome in nomes:
         pasta = RAIZ / "plugins" / nome

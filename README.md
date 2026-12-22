@@ -24,7 +24,7 @@ Depois instale só o que for usar, trocando o nome:
 /plugin install ourives@skills-em-portugues
 ```
 
-**No aplicativo do Claude:** baixe o arquivo `.plugin` da skill em [Releases](https://github.com/fabinthekid-coder/claude-skills/releases/latest) e envie na área de plugins. A disponibilidade depende do plano.
+**No aplicativo do Claude:** baixe o arquivo `.plugin` da skill na pasta [downloads](downloads) e envie na área de plugins. A disponibilidade depende do plano.
 
 ## Skills
 
@@ -121,6 +121,7 @@ plugins/NOME/          um plugin independente por skill
     references/        apoio lido sob demanda
     scripts/           conferências em Python
     evals/             casos de avaliação
+downloads/             um arquivo .plugin por skill
 ferramentas/           validação e empacotamento
 testes/                testes dos scripts
 modelo/                ponto de partida para uma skill nova

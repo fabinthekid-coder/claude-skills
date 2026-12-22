@@ -16,6 +16,7 @@
 pip install pyyaml
 python ferramentas/validar.py
 python -m unittest discover testes
+python ferramentas/empacotar.py   # atualiza downloads/
 ```
 
 A mesma verificação roda no GitHub a cada envio.
