@@ -18,7 +18,7 @@ Slides em PNG e PDF, legenda, variações de capa e créditos das imagens.
 ## Instalação
 
 ```
-/plugin marketplace add fabinthekid-coder/claude-skills
+/plugin marketplace add FabioCFilho/claude-skills
 ```
 
 ```

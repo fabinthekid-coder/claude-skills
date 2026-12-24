@@ -22,7 +22,7 @@ Projeto configurado ou tarefa concluída, com relato do que foi verificado.
 ## Instalação
 
 ```
-/plugin marketplace add fabinthekid-coder/claude-skills
+/plugin marketplace add FabioCFilho/claude-skills
 ```
 
 ```

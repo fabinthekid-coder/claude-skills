@@ -18,7 +18,7 @@ Diagnóstico, rodadas corrigidas, simulado e folha da véspera.
 ## Instalação
 
 ```
-/plugin marketplace add fabinthekid-coder/claude-skills
+/plugin marketplace add FabioCFilho/claude-skills
 ```
 
 ```

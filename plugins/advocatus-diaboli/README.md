@@ -18,7 +18,7 @@ Pontos cegos por gravidade, cada um com saída, e perguntas em três níveis.
 ## Instalação
 
 ```
-/plugin marketplace add fabinthekid-coder/claude-skills
+/plugin marketplace add FabioCFilho/claude-skills
 ```
 
 ```

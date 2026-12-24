@@ -4,7 +4,7 @@
 
 Doze skills que ensinam o Claude a escrever, pesquisar, divulgar e automatizar com método: etapas claras, critério de pronto e conferência no fim.
 
-[![Validação](https://github.com/fabinthekid-coder/claude-skills/actions/workflows/validar.yml/badge.svg)](https://github.com/fabinthekid-coder/claude-skills/actions/workflows/validar.yml)
+[![Validação](https://github.com/FabioCFilho/claude-skills/actions/workflows/validar.yml/badge.svg)](https://github.com/FabioCFilho/claude-skills/actions/workflows/validar.yml)
 
 [Instalar](#instalação) · [Skills](#skills) · [Exemplo](#exemplo) · [Qual usar](#qual-usar) · [Como a qualidade é conferida](#como-a-qualidade-é-conferida) · [English](README.en.md)
 
@@ -15,7 +15,7 @@ Uma *skill* é um conjunto de instruções, textos de apoio e scripts que o Clau
 No Claude Code, adicione a coleção uma vez:
 
 ```
-/plugin marketplace add fabinthekid-coder/claude-skills
+/plugin marketplace add FabioCFilho/claude-skills
 ```
 
 Depois instale só o que for usar, trocando o nome:
@@ -129,10 +129,10 @@ modelo/                ponto de partida para uma skill nova
 
 ## Contribuir
 
-Problemas e sugestões são bem-vindos em [Issues](https://github.com/fabinthekid-coder/claude-skills/issues). Para propor uma skill, veja [CONTRIBUTING.md](CONTRIBUTING.md).
+Problemas e sugestões são bem-vindos em [Issues](https://github.com/FabioCFilho/claude-skills/issues). Para propor uma skill, veja [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Autor e licença
 
-Criado por [Fábio Ferreira Filho](https://github.com/fabinthekid-coder).
+Criado por [Fábio Ferreira Filho](https://github.com/FabioCFilho).
 
 Toda a coleção usa a licença [MIT](LICENSE): pode usar, adaptar e redistribuir, mantendo o aviso de autoria.

@@ -23,7 +23,7 @@ Texto revisado, lista de mudanças com motivo e observações sobre o que ficou 
 ## Instalação
 
 ```
-/plugin marketplace add fabinthekid-coder/claude-skills
+/plugin marketplace add FabioCFilho/claude-skills
 ```
 
 ```

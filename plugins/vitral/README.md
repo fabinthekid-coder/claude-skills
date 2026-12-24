@@ -18,7 +18,7 @@ Peça pronta, legenda, texto alternativo e tabela que liga cada afirmação à f
 ## Instalação
 
 ```
-/plugin marketplace add fabinthekid-coder/claude-skills
+/plugin marketplace add FabioCFilho/claude-skills
 ```
 
 ```

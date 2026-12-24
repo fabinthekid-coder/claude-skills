@@ -18,7 +18,7 @@ Comentário por unidade e, no fim, um estudo montado com perguntas e fontes.
 ## Instalação
 
 ```
-/plugin marketplace add fabinthekid-coder/claude-skills
+/plugin marketplace add FabioCFilho/claude-skills
 ```
 
 ```

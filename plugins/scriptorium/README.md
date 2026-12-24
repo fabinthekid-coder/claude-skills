@@ -22,7 +22,7 @@ Texto com referências e uma nota com suposições, pendências e registro do us
 ## Instalação
 
 ```
-/plugin marketplace add fabinthekid-coder/claude-skills
+/plugin marketplace add FabioCFilho/claude-skills
 ```
 
 ```

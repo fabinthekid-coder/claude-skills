@@ -22,7 +22,7 @@ Documento único, quadro de divergências e nota do que ficou de fora.
 ## Instalação
 
 ```
-/plugin marketplace add fabinthekid-coder/claude-skills
+/plugin marketplace add FabioCFilho/claude-skills
 ```
 
 ```

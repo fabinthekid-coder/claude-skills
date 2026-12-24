@@ -4,7 +4,7 @@
 
 Twelve skills that teach Claude to write, research, communicate and automate with method: clear steps, a definition of done and a final check. The skills themselves are written in Brazilian Portuguese.
 
-[![Validação](https://github.com/fabinthekid-coder/claude-skills/actions/workflows/validar.yml/badge.svg)](https://github.com/fabinthekid-coder/claude-skills/actions/workflows/validar.yml)
+[![Validação](https://github.com/FabioCFilho/claude-skills/actions/workflows/validar.yml/badge.svg)](https://github.com/FabioCFilho/claude-skills/actions/workflows/validar.yml)
 
 [Português](README.md)
 
@@ -13,7 +13,7 @@ Twelve skills that teach Claude to write, research, communicate and automate wit
 In Claude Code:
 
 ```
-/plugin marketplace add fabinthekid-coder/claude-skills
+/plugin marketplace add FabioCFilho/claude-skills
 ```
 
 ```
@@ -62,4 +62,4 @@ In Claude Code:
 
 ## Author and licence
 
-Created by [Fábio Ferreira Filho](https://github.com/fabinthekid-coder). The whole collection is [MIT](LICENSE) licensed.
+Created by [Fábio Ferreira Filho](https://github.com/FabioCFilho). The whole collection is [MIT](LICENSE) licensed.

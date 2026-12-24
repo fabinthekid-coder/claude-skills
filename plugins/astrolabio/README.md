@@ -22,7 +22,7 @@ Resposta curta, quadro-síntese, achados com link, registro das buscas e limites
 ## Instalação
 
 ```
-/plugin marketplace add fabinthekid-coder/claude-skills
+/plugin marketplace add FabioCFilho/claude-skills
 ```
 
 ```

@@ -22,7 +22,7 @@ Documento completo, glossário e notas sobre ambiguidades e escolhas.
 ## Instalação
 
 ```
-/plugin marketplace add fabinthekid-coder/claude-skills
+/plugin marketplace add FabioCFilho/claude-skills
 ```
 
 ```

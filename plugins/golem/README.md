@@ -18,7 +18,7 @@ Instrução pronta, modo de usar, resultado dos testes e registro de versão.
 ## Instalação
 
 ```
-/plugin marketplace add fabinthekid-coder/claude-skills
+/plugin marketplace add FabioCFilho/claude-skills
 ```
 
 ```
